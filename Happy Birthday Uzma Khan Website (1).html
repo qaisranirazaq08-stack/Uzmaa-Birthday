@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Uzma Khan • 10 January 2027</title>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            velvet: {
+              950: '#0f0714',
+              900: '#1a0c24',
+              800: '#291338',
+            },
+            rosegold: {
+              100: '#fdf2f4',
+              200: '#fce7eb',
+              300: '#f8cdd6',
+              400: '#f2a4b6',
+              500: '#e87996',
+              600: '#d45477',
+              700: '#b33b5d',
+            },
+            champagne: {
+              200: '#f7e7ce',
+              300: '#efd3a8',
+              400: '#e5bc7d',
+              500: '#d6a354',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    /* Custom Luxury Rose-Gold & Midnight-Velvet Theme Styles */
+    body {
+      background: radial-gradient(circle at 20% 10%, #2a1138 0%, #14081f 48%, #0a040f 100%);
+      color: #ffffff;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .glass-card {
+      background: rgba(24, 12, 36, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(245, 196, 94, 0.32);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .rosegold-gradient-text {
+      background: linear-gradient(135deg, #ffffff 0%, #fff5eb 45%, #f5c45e 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .rosegold-btn {
+      background: linear-gradient(135deg, #d94e73 0%, #b8375a 55%, #c4883b 100%);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rosegold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(232, 121, 150, 0.45);
+    }
+
+    .rosegold-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Profile Halo & Sparkle Pulse */
+    @keyframes haloPulse {
+      0%, 100% {
+        box-shadow: 0 0 25px rgba(242, 164, 182, 0.45), 0 0 60px rgba(214, 163, 84, 0.25);
+      }
+      50% {
+        box-shadow: 0 0 40px rgba(242, 164, 182, 0.75), 0 0 85px rgba(214, 163, 84, 0.45);
+      }
+    }
+
+    .profile-halo {
+      animation: haloPulse 3.6s ease-in-out infinite;
+    }
+
+    /* Floating Interactive Balloons & Hearts Layer */
+    #floating-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 20;
+      overflow: hidden;
+    }
+
+    .floating-item {
+      position: absolute;
+      bottom: -110px;
+      pointer-events: auto;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      animation: floatUp linear forwards;
+      transition: transform 0.15s ease;
+    }
+
+    .floating-item:hover {
+      transform: scale(1.14);
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(-4deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.96;
+      }
+      50% {
+        transform: translateY(-55vh) rotate(5deg);
+      }
+      90% {
+        opacity: 0.92;
+      }
+      100% {
+        transform: translateY(-120vh) rotate(-4deg);
+        opacity: 0;
+      }
+    }
+
+    /* Candle Flame Flicker */
+    @keyframes flicker {
+      0%, 100% {
+        transform: scale(1) rotate(-2deg);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.12, 0.92) rotate(3deg);
+        opacity: 0.88;
+      }
+    }
+
+    .candle-flame {
+      transform-origin: center bottom;
+      animation: flicker 0.9s infinite ease-in-out;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    .candle-flame.blown-out {
+      opacity: 0 !important;
+      transform: scale(0) !important;
+      animation: none;
+    }
+
+    /* Subtle Starry Background Dots */
+    .bg-sparkles {
+      background-image:
+        radial-gradient(1.5px 1.5px at 15% 25%, rgba(252, 231, 235, 0.45) 50%, transparent 100%),
+        radial-gradient(2px 2px at 75% 18%, rgba(239, 211, 168, 0.45) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 42% 65%, rgba(242, 164, 182, 0.4) 50%, transparent 100%),
+        radial-gradient(2px 2px at 85% 75%, rgba(239, 211, 168, 0.35) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 22% 85%, rgba(252, 231, 235, 0.35) 50%, transparent 100%);
+      background-size: 320px 320px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased bg-sparkles selection:bg-rosegold-500 selection:text-white">
+
+  <!-- Interactive Floating Balloons & Hearts Layer -->
+  <div id="floating-stage" aria-hidden="true"></div>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-banner" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 px-5 py-3 rounded-2xl bg-velvet-950 border border-[#f5c45e]/60 text-white text-xs sm:text-sm font-semibold shadow-2xl backdrop-blur-md">
+    <span id="toast-icon">✨</span>
+    <span id="toast-message">Notification</span>
+  </div>
+
+  <!-- Main Content Container -->
+  <main class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 pt-8 pb-16">
+
+    <!-- Top Celebration Pill -->
+    <div class="flex justify-center mb-6">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-[#f5c45e]/45 text-[#fff5eb] text-xs sm:text-sm font-semibold tracking-wide shadow-md">
+        <span>✨</span>
+        <span>10 January 2027 • A Special Birthday Gift For You</span>
+        <span>✨</span>
+      </div>
+    </div>
+
+    <!-- 1. HERO & PROFILE SECTION -->
+    <section class="glass-card rounded-3xl p-6 sm:p-10 text-center mb-8 relative overflow-hidden">
+      <!-- Decorative Corner Glows -->
+      <div class="absolute -top-24 -left-24 w-56 h-56 rounded-full bg-rosegold-500/20 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -right-24 w-56 h-56 rounded-full bg-champagne-400/20 blur-3xl pointer-events-none"></div>
+
+      <!-- Circular Rose-Gold Profile Frame -->
+      <div class="relative inline-block mb-5">
+        <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-full p-1.5 bg-gradient-to-tr from-rosegold-400 via-champagne-300 to-rosegold-600 profile-halo mx-auto">
+          <div class="w-full h-full rounded-full overflow-hidden bg-velvet-900 relative">
+            <img
+              id="uzma-profile-img"
+              src="https://placehold.co/400x400/291338/f8cdd6?text=Uzma+Khan"
+              alt="Uzma Khan"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x400/291338/f8cdd6?text=Uzma+Khan';"
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Heading & Subtitle -->
+      <h1 class="font-serif text-3xl sm:text-5xl font-extrabold rosegold-gradient-text tracking-tight leading-tight mb-2">
+        Happy Birthday Uzma Khan
+      </h1>
+      <p class="text-sm sm:text-base text-[#fff5eb] font-medium mb-6">
+        10 January 2027 &bull; Celebrating Grace, Joy &amp; Endless Blessings
+      </p>
+
+      <!-- Live Real-Time Countdown Timer to 10 January 2027 -->
+      <div class="max-w-lg mx-auto mb-6">
+        <p id="countdown-label" class="text-xs uppercase tracking-widest text-[#f5c45e] font-bold mb-3">
+          Countdown to 10 January 2027
+        </p>
+        <div class="grid grid-cols-4 gap-2.5 sm:gap-4">
+          <div class="rounded-2xl bg-velvet-950/90 border border-[#f5c45e]/30 py-3 px-2">
+            <div id="cd-days" class="font-serif text-2xl sm:text-3xl font-bold text-white">00</div>
+            <div class="text-[11px] uppercase tracking-wider text-[#fff5eb] font-semibold mt-0.5">Days</div>
+          </div>
+          <div class="rounded-2xl bg-velvet-950/90 border border-[#f5c45e]/30 py-3 px-2">
+            <div id="cd-hours" class="font-serif text-2xl sm:text-3xl font-bold text-white">00</div>
+            <div class="text-[11px] uppercase tracking-wider text-[#fff5eb] font-semibold mt-0.5">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-velvet-950/90 border border-[#f5c45e]/30 py-3 px-2">
+            <div id="cd-mins" class="font-serif text-2xl sm:text-3xl font-bold text-white">00</div>
+            <div class="text-[11px] uppercase tracking-wider text-[#fff5eb] font-semibold mt-0.5">Minutes</div>
+          </div>
+          <div class="rounded-2xl bg-velvet-950/90 border border-[#f5c45e]/30 py-3 px-2">
+            <div id="cd-secs" class="font-serif text-2xl sm:text-3xl font-bold text-[#f5c45e]">00</div>
+            <div class="text-[11px] uppercase tracking-wider text-[#fff5eb] font-semibold mt-0.5">Seconds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. INTERACTIVE BALLOONS & FLOATING HEARTS TRIGGER -->
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <button
+          type="button"
+          id="release-balloons-btn"
+          class="rosegold-btn text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-full shadow-lg inline-flex items-center gap-2 cursor-pointer"
+        >
+          <span>🎈</span>
+          <span>Release More Balloons &amp; Hearts</span>
+          <span>💖</span>
+        </button>
+      </div>
+      <p class="text-xs text-[#fff5eb]/90 mt-2.5">
+        Tip: Tap any floating balloon or glowing heart on your screen to pop it with confetti!
+      </p>
+    </section>
+
+    <!-- 3. INTERACTIVE BIRTHDAY CAKE CELEBRATION -->
+    <section class="glass-card rounded-3xl p-6 sm:p-8 text-center mb-8">
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-[#f5c45e]/40 text-[#f5c45e] text-xs font-bold uppercase tracking-wider mb-2">
+        <span>🎂</span>
+        <span>Special Birthday Celebration</span>
+        <span>✨</span>
+      </div>
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold rosegold-gradient-text mb-2">
+        A Special Birthday Gift for Uzma Khan!
+      </h2>
+      <p id="cake-instruction" class="text-xs sm:text-sm text-[#fff5eb] max-w-md mx-auto mb-5 leading-relaxed">
+        Tap the luxury birthday cake below to blow out the glowing candles and make a birthday wish! 🎉
+      </p>
+
+      <!-- Multi-Tiered Illustrated Luxury Birthday Cake SVG -->
+      <div class="flex justify-center">
+        <button
+          type="button"
+          id="birthday-cake-btn"
+          aria-label="Tap to blow out birthday candles"
+          class="group relative focus:outline-none cursor-pointer transition-transform duration-300 hover:scale-105 active:scale-95"
+        >
+          <svg class="w-64 h-64 sm:w-72 sm:h-72 drop-shadow-[0_18px_35px_rgba(232,121,150,0.35)]" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Soft Radial Glow Behind Cake -->
+            <circle cx="150" cy="160" r="115" fill="url(#cakeGlow)" />
+
+            <!-- Cake Stand -->
+            <ellipse cx="150" cy="264" rx="95" ry="12" fill="#d6a354" />
+            <rect x="136" y="236" width="28" height="28" rx="4" fill="url(#goldStand)" />
+            <ellipse cx="150" cy="236" rx="112" ry="14" fill="#f7e7ce" stroke="#d6a354" stroke-width="2.5" />
+
+            <!-- Bottom Tier -->
+            <rect x="62" y="182" width="176" height="54" rx="14" fill="url(#tierBottom)" stroke="#f8cdd6" stroke-width="2" />
+            <!-- Bottom Tier Gold Pearl Trim -->
+            <path d="M68 228 Q90 236 112 228 Q131 236 150 228 Q169 236 188 228 Q210 236 232 228" stroke="#efd3a8" stroke-width="3" stroke-linecap="round" fill="none" />
+            <!-- Bottom Tier Frosting Drips -->
+            <path d="M62 192 Q78 208 92 194 Q106 212 120 194 Q135 210 150 194 Q165 212 180 194 Q194 210 208 194 Q222 208 238 192 L238 184 Q238 182 224 182 L76 182 Q62 182 62 184 Z" fill="#fff5f7" />
+
+            <!-- Middle Tier -->
+            <rect x="86" y="132" width="128" height="50" rx="12" fill="url(#tierMiddle)" stroke="#f8cdd6" stroke-width="2" />
+            <!-- Middle Tier Hearts & Pearls -->
+            <circle cx="110" cy="162" r="3.5" fill="#efd3a8" />
+            <circle cx="130" cy="165" r="3.5" fill="#efd3a8" />
+            <circle cx="150" cy="162" r="4" fill="#fff5f7" />
+            <circle cx="170" cy="165" r="3.5" fill="#efd3a8" />
+            <circle cx="190" cy="162" r="3.5" fill="#efd3a8" />
+            <!-- Middle Tier Frosting Drips -->
+            <path d="M86 140 Q100 154 114 142 Q128 156 142 142 Q156 156 170 142 Q184 156 198 142 Q206 150 214 140 L214 134 Q214 132 202 132 L98 132 Q86 132 86 134 Z" fill="#fce7eb" />
+
+            <!-- Top Tier -->
+            <rect x="110" y="90" width="80" height="42" rx="10" fill="url(#tierTop)" stroke="#efd3a8" stroke-width="2" />
+            <text x="150" y="117" text-anchor="middle" fill="#fff5f7" font-family="Playfair Display, serif" font-weight="700" font-size="13" letter-spacing="1">UZMA</text>
+
+            <!-- Three Luxury Candles -->
+            <!-- Left Candle -->
+            <rect x="123" y="62" width="7" height="28" rx="3" fill="#fff5f7" stroke="#e87996" stroke-width="1.2" />
+            <path d="M123 70 L130 74 M123 78 L130 82" stroke="#e87996" stroke-width="1.5" />
+            <g class="candle-flame">
+              <path d="M126.5 42 C131 50 132 56 126.5 59 C121 56 122 50 126.5 42 Z" fill="#ffbe3b" />
+              <path d="M126.5 47 C128.5 52 129 55 126.5 57 C124 55 124.5 52 126.5 47 Z" fill="#fff7cc" />
+            </g>
+
+            <!-- Center Candle -->
+            <rect x="146.5" y="56" width="7" height="34" rx="3" fill="#efd3a8" stroke="#d45477" stroke-width="1.2" />
+            <path d="M146.5 65 L153.5 69 M146.5 74 L153.5 78 M146.5 83 L153.5 87" stroke="#d45477" stroke-width="1.5" />
+            <g class="candle-flame">
+              <path d="M150 35 C155 44 156 50 150 53 C144 50 145 44 150 35 Z" fill="#ffbe3b" />
+              <path d="M150 40 C152 46 152.5 49 150 51 C147.5 49 148 46 150 40 Z" fill="#fff7cc" />
+            </g>
+
+            <!-- Right Candle -->
+            <rect x="170" y="62" width="7" height="28" rx="3" fill="#fff5f7" stroke="#e87996" stroke-width="1.2" />
+            <path d="M170 70 L177 74 M170 78 L177 82" stroke="#e87996" stroke-width="1.5" />
+            <g class="candle-flame">
+              <path d="M173.5 42 C178 50 179 56 173.5 59 C168 56 169 50 173.5 42 Z" fill="#ffbe3b" />
+              <path d="M173.5 47 C175.5 52 176 55 173.5 57 C171 55 171.5 52 173.5 47 Z" fill="#fff7cc" />
+            </g>
+
+            <defs>
+              <radialGradient id="cakeGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f2a4b6" stop-opacity="0.32" />
+                <stop offset="100%" stop-color="#f2a4b6" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="goldStand" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#b88435" />
+                <stop offset="50%" stop-color="#f7e7ce" />
+                <stop offset="100%" stop-color="#b88435" />
+              </linearGradient>
+              <linearGradient id="tierBottom" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e87996" />
+                <stop offset="100%" stop-color="#9e3352" />
+              </linearGradient>
+              <linearGradient id="tierMiddle" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f2a4b6" />
+                <stop offset="100%" stop-color="#c94b6e" />
+              </linearGradient>
+              <linearGradient id="tierTop" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#d45477" />
+                <stop offset="100%" stop-color="#7c223c" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Celebration Banner (Shown when candles are blown out) -->
+      <div id="cake-celebration-banner" class="hidden mt-4 p-4 rounded-2xl bg-gradient-to-r from-rosegold-600/35 via-[#f5c45e]/25 to-rosegold-600/35 border border-[#f5c45e]/60 text-white font-serif text-base sm:text-lg font-bold">
+        🎉 May every dream you hold come true, Uzma Khan! Happy Birthday! 🎉
+      </div>
+    </section>
+
+    <!-- 4. PRIVATE BIRTHDAY WISHES BOX (ADMIN-ONLY VISIBILITY) -->
+    <section class="glass-card rounded-3xl p-6 sm:p-8 mb-8">
+      <div class="text-center mb-6">
+        <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-[#f5c45e]/40 text-[#f5c45e] text-xs font-bold uppercase tracking-wider mb-2">
+          <span>🔒</span>
+          <span>100% Private Wishes Vault</span>
+        </div>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold rosegold-gradient-text mb-1.5">
+          Send a Private Birthday Wish to Uzma
+        </h2>
+        <p class="text-xs sm:text-sm text-[#fff5eb] max-w-md mx-auto leading-relaxed">
+          Choose a Balloon, Heart, or Cake card below. Your message goes privately to the Admin Vault and is never shown publicly.
+        </p>
+      </div>
+
+      <!-- Wish Form -->
+      <form id="wish-form" class="space-y-4 max-w-lg mx-auto">
+        <!-- Sender Name -->
+        <div>
+          <label for="sender-name" class="block text-xs font-bold uppercase tracking-wider text-[#fff5eb] mb-1.5">
+            Your Name
+          </label>
+          <input
+            type="text"
+            id="sender-name"
+            required
+            maxlength="60"
+            placeholder="Enter your name..."
+            class="w-full px-4 py-3 rounded-xl bg-white text-[#1E1B2E] placeholder-slate-500 font-medium border-2 border-transparent text-sm focus:outline-none focus:border-[#f5c45e] transition shadow-inner"
+          />
+        </div>
+
+        <!-- Card Style Selector (Balloon, Heart, Cake) -->
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-[#fff5eb] mb-1.5">
+            Choose Your Wish Card Style
+          </span>
+          <div class="grid grid-cols-3 gap-2.5">
+            <label class="cursor-pointer">
+              <input type="radio" name="wish-theme" value="balloon" class="peer sr-only" checked />
+              <div class="p-3 rounded-xl bg-velvet-950/90 border border-white/20 peer-checked:border-[#f5c45e] peer-checked:bg-rosegold-600/35 text-center transition">
+                <div class="text-2xl mb-1">🎈</div>
+                <div class="text-xs font-bold text-white">Balloon</div>
+              </div>
+            </label>
+
+            <label class="cursor-pointer">
+              <input type="radio" name="wish-theme" value="heart" class="peer sr-only" />
+              <div class="p-3 rounded-xl bg-velvet-950/90 border border-white/20 peer-checked:border-[#f5c45e] peer-checked:bg-rosegold-600/35 text-center transition">
+                <div class="text-2xl mb-1">💖</div>
+                <div class="text-xs font-bold text-white">Heart</div>
+              </div>
+            </label>
+
+            <label class="cursor-pointer">
+              <input type="radio" name="wish-theme" value="cake" class="peer sr-only" />
+              <div class="p-3 rounded-xl bg-velvet-950/90 border border-white/20 peer-checked:border-[#f5c45e] peer-checked:bg-rosegold-600/35 text-center transition">
+                <div class="text-2xl mb-1">🎂</div>
+                <div class="text-xs font-bold text-white">Cake</div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Birthday Wish Message -->
+        <div>
+          <label for="wish-message" class="block text-xs font-bold uppercase tracking-wider text-[#fff5eb] mb-1.5">
+            Your Birthday Wish for Uzma Khan
+          </label>
+          <textarea
+            id="wish-message"
+            required
+            rows="4"
+            maxlength="600"
+            placeholder="Write your heartfelt birthday prayer or message for Uzma..."
+            class="w-full px-4 py-3 rounded-xl bg-white text-[#1E1B2E] placeholder-slate-500 font-medium border-2 border-transparent text-sm focus:outline-none focus:border-[#f5c45e] transition resize-none shadow-inner"
+          ></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button
+          type="submit"
+          id="submit-wish-btn"
+          class="w-full rosegold-btn text-white font-bold text-sm py-3.5 px-6 rounded-xl shadow-lg flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <span>✨</span>
+          <span>Send Private Birthday Wish</span>
+        </button>
+      </form>
+
+      <!-- Private Confirmation Box (Shown after sending) -->
+      <div id="wish-sent-confirmation" class="hidden max-w-lg mx-auto text-center py-6 px-4 rounded-2xl bg-emerald-950/80 border border-emerald-400/50">
+        <div class="text-4xl mb-2">💌</div>
+        <h3 class="font-serif text-xl font-bold text-white mb-1">
+          Your private wish has been sent to Uzma!
+        </h3>
+        <p class="text-xs sm:text-sm text-[#fff5eb] mb-4">
+          Thank you for celebrating Uzma Khan. For privacy, your message is safely stored in the Admin Vault.
+        </p>
+        <button
+          type="button"
+          id="send-another-wish-btn"
+          class="px-5 py-2.5 rounded-xl bg-white text-[#1E1B2E] hover:bg-[#fff5eb] text-xs font-bold transition cursor-pointer"
+        >
+          Send Another Wish
+        </button>
+      </div>
+    </section>
+
+    <!-- 5. ADMIN-ONLY WISHES VAULT DASHBOARD (Unlocked via Password) -->
+    <section id="admin-dashboard" class="hidden rounded-3xl p-6 sm:p-8 mb-10 bg-gradient-to-br from-[#FFFDF9] via-[#FAF7F2] to-[#F5EBDC] text-[#1E1B2E] border-2 border-[#D49A2A] shadow-2xl">
+      <!-- Luxury Admin Vault Header -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[#D49A2A]/35">
+        <div class="flex flex-wrap items-center gap-3">
+          <h3 class="font-serif italic text-2xl sm:text-3xl font-extrabold tracking-wide bg-gradient-to-r from-[#8B264B] via-[#B33B5D] to-[#B87D1E] bg-clip-text text-transparent">
+            ✨ Private Wishes Vault for Uzma
+          </h3>
+          <span id="wish-count-badge" class="px-3.5 py-1 rounded-full bg-gradient-to-r from-[#8B264B] to-[#D49A2A] text-white font-serif text-xs font-bold tracking-wide shadow">
+            0 Wishes
+          </span>
+        </div>
+        <button
+          type="button"
+          id="admin-logout-btn"
+          class="px-4 py-2 rounded-xl bg-[#1E1B2E] hover:bg-[#312c4a] text-[#f5c45e] font-serif text-xs font-bold tracking-wider uppercase shadow cursor-pointer transition"
+        >
+          🔒 Lock Vault
+        </button>
+      </div>
+
+      <!-- Admin Controls: Profile Photo, Share & Export Website -->
+      <div class="mb-5 p-4 rounded-2xl bg-white border border-[#D49A2A]/50 shadow-sm">
+        <div class="font-serif text-sm font-bold tracking-wide text-[#8B264B] mb-1.5">
+          ⚙️ Admin Controls (Only Visible to Admin)
+        </div>
+        <p class="text-xs text-[#4A4458] mb-3 leading-relaxed">
+          Manage the profile picture for Uzma Khan, share the celebration link on WhatsApp, or export the standalone HTML file.
+        </p>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <label
+            for="profile-upload-input"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#8B264B] hover:bg-[#701d3c] text-white text-xs font-bold shadow cursor-pointer transition"
+          >
+            <span>📸</span>
+            <span>Change Profile Photo</span>
+          </label>
+          <input id="profile-upload-input" type="file" accept="image/*" class="hidden" />
+
+          <button
+            type="button"
+            id="whatsapp-share-btn"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-bold shadow cursor-pointer transition"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>Share on WhatsApp</span>
+          </button>
+
+          <button
+            type="button"
+            id="copy-link-btn"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#1E1B2E] hover:bg-[#312c4a] text-white text-xs font-bold shadow cursor-pointer transition"
+          >
+            <span>🔗</span>
+            <span>Copy Link</span>
+          </button>
+
+          <button
+            type="button"
+            id="admin-download-html-btn"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#D49A2A] hover:bg-[#be861f] text-[#1E1B2E] text-xs font-extrabold shadow cursor-pointer transition"
+          >
+            <span>⬇️</span>
+            <span>Download / Export HTML File</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Live Public Cloud Sync (Firebase) Setup Panel -->
+      <div class="mb-6 p-4 rounded-2xl bg-white border border-[#D49A2A]/50 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+          <div class="font-serif text-sm font-bold tracking-wide text-[#8B264B]">
+            ☁️ Live Public Cloud Sync (Firebase)
+          </div>
+          <span id="cloud-sync-status-badge" class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold">
+            Local Mode (Not Connected)
+          </span>
+        </div>
+        <p class="text-xs text-[#4A4458] mb-3 leading-relaxed">
+          Connect a free Firebase Firestore project so the profile picture you upload and all guest birthday wishes save permanently in the cloud and sync live for every public visitor on GitHub Pages.
+        </p>
+        <div class="space-y-2.5">
+          <textarea
+            id="firebase-config-input"
+            rows="4"
+            placeholder='Paste your Firebase Web Config object or JSON here, e.g. {"apiKey":"...","authDomain":"...","projectId":"...","storageBucket":"...","messagingSenderId":"...","appId":"..."}'
+            class="w-full p-3 rounded-xl bg-[#FAF7F2] text-[#1E1B2E] placeholder-slate-500 border border-[#D49A2A]/50 font-mono text-xs focus:outline-none focus:border-[#8B264B]"
+          ></textarea>
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              id="save-firebase-config-btn"
+              class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#8B264B] to-[#D49A2A] hover:brightness-110 text-white text-xs font-bold shadow cursor-pointer transition"
+            >
+              <span>☁️</span>
+              <span>Save &amp; Connect Cloud Sync</span>
+            </button>
+            <button
+              type="button"
+              id="clear-firebase-config-btn"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs font-bold cursor-pointer transition"
+            >
+              <span>Disconnect</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap gap-2 mb-5">
+        <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#8B264B] text-white cursor-pointer">
+          All Wishes
+        </button>
+        <button type="button" data-filter="balloon" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-[#1E1B2E] border border-[#D49A2A]/40 hover:bg-[#f3ece1] cursor-pointer">
+          🎈 Balloons
+        </button>
+        <button type="button" data-filter="heart" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-[#1E1B2E] border border-[#D49A2A]/40 hover:bg-[#f3ece1] cursor-pointer">
+          💖 Hearts
+        </button>
+        <button type="button" data-filter="cake" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-[#1E1B2E] border border-[#D49A2A]/40 hover:bg-[#f3ece1] cursor-pointer">
+          🎂 Cakes
+        </button>
+        <button type="button" data-filter="favorite" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-[#1E1B2E] border border-[#D49A2A]/40 hover:bg-[#f3ece1] cursor-pointer">
+          ⭐ Favorites
+        </button>
+      </div>
+
+      <!-- Wishes List -->
+      <div id="admin-wishes-list" class="space-y-3">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- Footer with Attractive Visible Admin Vault Button -->
+    <footer class="text-center text-xs text-[#fff5eb]/85 space-y-3">
+      <p class="font-medium">Crafted with love as a Special Gift for Uzma Khan &bull; 10 January 2027</p>
+      <div>
+        <button
+          type="button"
+          id="open-admin-modal-btn"
+          class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-[#d94e73] via-[#b8375a] to-[#c4883b] hover:brightness-110 border border-[#f5c45e]/70 text-white font-serif text-sm font-bold tracking-wide shadow-[0_8px_24px_rgba(232,121,150,0.4)] transition transform hover:-translate-y-0.5 cursor-pointer"
+        >
+          <span>🔐</span>
+          <span>Admin Vault (View Wishes)</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ADMIN PASSWORD LOGIN MODAL -->
+  <div id="admin-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-gradient-to-b from-[#FFFDF9] to-[#F7EFE4] text-[#1E1B2E] border-2 border-[#D49A2A] rounded-3xl max-w-sm w-full p-6 shadow-2xl relative">
+      <button type="button" id="close-admin-modal-btn" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#1E1B2E]/10 hover:bg-[#1E1B2E]/20 text-[#1E1B2E] flex items-center justify-center text-sm font-bold cursor-pointer">
+        ✕
+      </button>
+
+      <div class="text-center mb-5">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#8B264B]/15 to-[#D49A2A]/25 border border-[#D49A2A] text-2xl flex items-center justify-center mx-auto mb-2">
+          🔐
+        </div>
+        <h3 class="font-serif italic text-2xl font-extrabold tracking-wide text-[#8B264B]">
+          Admin Vault Access
+        </h3>
+        <p class="text-xs text-[#4A4458] mt-1 font-medium">
+          Enter the Admin Password to unlock the private birthday wishes for Uzma.
+        </p>
+      </div>
+
+      <form id="admin-pin-form" class="space-y-4">
+        <input
+          type="password"
+          id="admin-pin-input"
+          autocomplete="current-password"
+          maxlength="32"
+          required
+          placeholder="Enter Admin Password"
+          class="w-full px-4 py-3 rounded-xl bg-white text-[#1E1B2E] placeholder-slate-400 border-2 border-[#D49A2A]/50 font-bold text-center text-base tracking-widest focus:outline-none focus:border-[#8B264B]"
+        />
+        <p id="admin-pin-error" class="hidden text-center text-xs text-rose-700 font-bold">
+          Incorrect password. Please try again.
+        </p>
+        <button
+          type="submit"
+          class="w-full bg-gradient-to-r from-[#8B264B] to-[#A8325D] hover:brightness-110 text-white font-serif font-bold text-sm tracking-wide py-3 rounded-xl shadow-lg transition cursor-pointer"
+        >
+          Unlock Wishes Vault
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SAVE & SHARE WEBSITE FILE MODAL -->
+  <div id="share-helper-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-[#FAF7F2] text-[#1E1B2E] border-2 border-[#D49A2A] rounded-3xl max-w-md w-full p-6 shadow-2xl relative text-center">
+      <button type="button" id="close-share-modal-btn" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#1E1B2E]/10 hover:bg-[#1E1B2E]/20 text-[#1E1B2E] flex items-center justify-center text-sm font-bold cursor-pointer">
+        ✕
+      </button>
+
+      <div class="w-12 h-12 rounded-full bg-[#D49A2A]/20 border border-[#D49A2A] text-2xl flex items-center justify-center mx-auto mb-3">
+        🎂
+      </div>
+      <h3 class="font-serif text-xl font-bold text-[#1E1B2E] mb-2">Save &amp; Share Website File</h3>
+      <p class="text-xs sm:text-sm text-[#4A4458] mb-4 leading-relaxed">
+        Your current profile photo and Cloud Sync configuration are embedded cleanly inside the exported HTML. Save it as <code>index.html</code> to host on GitHub Pages.
+      </p>
+
+      <div class="space-y-2.5 mb-3">
+        <button
+          type="button"
+          id="modal-download-html-btn"
+          class="w-full py-3 px-5 rounded-xl bg-[#D49A2A] hover:bg-[#be861f] text-[#1E1B2E] font-extrabold text-sm shadow-lg flex items-center justify-center gap-2 transition cursor-pointer"
+        >
+          <span>⬇️</span>
+          <span>Try Direct File Download</span>
+        </button>
+
+        <button
+          type="button"
+          id="modal-copy-html-btn"
+          class="w-full py-3 px-5 rounded-xl bg-[#8B264B] hover:bg-[#701d3c] text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition cursor-pointer"
+        >
+          <span>📋</span>
+          <span>Copy Full Website HTML Code</span>
+        </button>
+      </div>
+
+      <textarea
+        id="exported-html-box"
+        readonly
+        rows="4"
+        aria-label="Standalone Website HTML Code"
+        class="w-full p-2.5 rounded-xl bg-white text-[#1E1B2E] border border-[#D49A2A]/60 font-mono text-[11px] focus:outline-none select-all"
+      ></textarea>
+    </div>
+  </div>
+
+  <!-- Embedded Cloud Config Holder (Updated Automatically on Export) -->
+  <script id="embedded-firebase-config" type="application/json">null</script>
+
+  <!-- Firebase + Application Logic -->
+  <script type="module">
+    import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, collection, addDoc, onSnapshot, doc, setDoc, updateDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // ==========================================
+    // 1. STATE, STORAGE & FIREBASE SETUP
+    // ==========================================
+    const ADMIN_PIN = "uzmarazaq";
+    const LOCAL_WISHES_KEY = "uzma_birthday_wishes_v1";
+    const LOCAL_PHOTO_KEY = "uzma_birthday_profile_photo_v1";
+    const LOCAL_FB_CONFIG_KEY = "uzma_birthday_firebase_config_v1";
+
+    let allWishes = [];
+    let activeFilter = "all";
+    let db = null;
+    let appId = "uzma-khan-birthday-2027";
+    let useFirestore = false;
+    let currentUser = null;
+    let unsubscribeWishes = null;
+    let unsubscribeProfile = null;
+
+    function showToast(message, icon = "✨") {
+      const banner = document.getElementById("toast-banner");
+      if (!banner) return;
+      document.getElementById("toast-icon").textContent = icon;
+      document.getElementById("toast-message").textContent = message;
+      banner.classList.remove("hidden");
+      banner.classList.add("flex");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        banner.classList.add("hidden");
+        banner.classList.remove("flex");
+      }, 3600);
+    }
+
+    function updateCloudSyncBadge(connected, labelText) {
+      const badge = document.getElementById("cloud-sync-status-badge");
+      if (!badge) return;
+      if (connected) {
+        badge.className = "px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-300 text-[11px] font-bold";
+        badge.textContent = labelText || "Connected • Live Public Sync Active";
+      } else {
+        badge.className = "px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold";
+        badge.textContent = labelText || "Local Mode (Not Connected)";
+      }
+    }
+
+    function parseFirebaseConfigInput(rawInput) {
+      if (!rawInput || typeof rawInput !== "string") return null;
+      let text = rawInput.trim();
+      if (!text || text === "null") return null;
+
+      // Extract object literal if user pasted full `const firebaseConfig = { ... };` snippet
+      const firstBrace = text.indexOf("{");
+      const lastBrace = text.lastIndexOf("}");
+      if (firstBrace !== -1 && lastBrace !== -1 && lastBrace > firstBrace) {
+        text = text.slice(firstBrace, lastBrace + 1);
+      }
+
+      try {
+        const parsed = JSON.parse(text);
+        if (parsed && typeof parsed === "object" && parsed.apiKey && parsed.projectId) {
+          return parsed;
+        }
+      } catch (e) {
+        // Normalize unquoted JS object keys & single quotes into strict JSON
+        try {
+          const normalized = text
+            .replace(/\/\/.*$/gm, "")
+            .replace(/\/\*[\s\S]*?\*\//g, "")
+            .replace(/(['"])?([a-zA-Z0-9_]+)(['"])?\s*:/g, '"$2":')
+            .replace(/'([^'\\]*(\\.[^'\\]*)*)'/g, '"$1"')
+            .replace(/,\s*}/g, "}");
+          const parsed = JSON.parse(normalized);
+          if (parsed && typeof parsed === "object" && parsed.apiKey && parsed.projectId) {
+            return parsed;
+          }
+        } catch (err2) {
+          return null;
+        }
+      }
+      return null;
+    }
+
+    function getActiveFirebaseConfig() {
+      // 1. Runtime global config
+      try {
+        if (typeof __firebase_config !== "undefined" && __firebase_config) {
+          const cfg = typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config;
+          if (cfg && cfg.apiKey && cfg.projectId) return cfg;
+        }
+      } catch (e) {}
+
+      // 2. Embedded config inside HTML (for exported GitHub Pages builds)
+      try {
+        const embeddedEl = document.getElementById("embedded-firebase-config");
+        if (embeddedEl && embeddedEl.textContent) {
+          const cfg = parseFirebaseConfigInput(embeddedEl.textContent);
+          if (cfg) return cfg;
+        }
+      } catch (e) {}
+
+      // 3. Saved config in browser localStorage
+      try {
+        const savedRaw = localStorage.getItem(LOCAL_FB_CONFIG_KEY);
+        if (savedRaw) {
+          const cfg = parseFirebaseConfigInput(savedRaw);
+          if (cfg) return cfg;
+        }
+      } catch (e) {}
+
+      return null;
+    }
+
+    function loadLocalWishes() {
+      try {
+        const raw = localStorage.getItem(LOCAL_WISHES_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveLocalWishes() {
+      try {
+        localStorage.setItem(LOCAL_WISHES_KEY, JSON.stringify(allWishes));
+      } catch (e) {}
+    }
+
+    async function connectToFirestore(firebaseConfig, isManualConnect = false) {
+      if (!firebaseConfig || !firebaseConfig.apiKey || !firebaseConfig.projectId) {
+        useFirestore = false;
+        updateCloudSyncBadge(false);
+        return false;
+      }
+
+      try {
+        if (typeof __app_id !== "undefined" && __app_id) {
+          appId = __app_id;
+        } else if (firebaseConfig.projectId) {
+          appId = `uzma-birthday-${firebaseConfig.projectId}`;
+        }
+
+        const appName = `uzma-app-${firebaseConfig.projectId}`;
+        const existingApp = getApps().find((a) => a.name === appName);
+        const app = existingApp || initializeApp(firebaseConfig, appName);
+        const auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+        currentUser = auth.currentUser;
+        useFirestore = true;
+        updateCloudSyncBadge(true);
+
+        const cfgInput = document.getElementById("firebase-config-input");
+        if (cfgInput && !cfgInput.value.trim()) {
+          cfgInput.value = JSON.stringify(firebaseConfig, null, 2);
+        }
+
+        if (typeof unsubscribeWishes === "function") unsubscribeWishes();
+        if (typeof unsubscribeProfile === "function") unsubscribeProfile();
+
+        // Listen to public profile photo document so all visitors see updates live
+        const profileDocRef = doc(db, "artifacts", appId, "public", "data", "site_settings", "profile");
+        unsubscribeProfile = onSnapshot(
+          profileDocRef,
+          (docSnap) => {
+            if (docSnap.exists()) {
+              const data = docSnap.data();
+              if (data && data.photoUrl && typeof data.photoUrl === "string") {
+                profileImg.src = data.photoUrl;
+                profileImg.setAttribute("src", data.photoUrl);
+                try {
+                  localStorage.setItem(LOCAL_PHOTO_KEY, data.photoUrl);
+                } catch (err) {}
+              }
+            }
+          },
+          (err) => {
+            console.error("Profile sync listener error:", err);
+          }
+        );
+
+        // Listen to all birthday wishes
+        const wishesCol = collection(db, "artifacts", appId, "public", "data", "birthday_wishes");
+        unsubscribeWishes = onSnapshot(
+          wishesCol,
+          (snapshot) => {
+            const fetched = [];
+            snapshot.forEach((docSnap) => {
+              fetched.push({ id: docSnap.id, ...docSnap.data() });
+            });
+            fetched.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            allWishes = fetched;
+            saveLocalWishes();
+            renderAdminWishes();
+          },
+          (err) => {
+            console.error("Wishes sync listener error:", err);
+          }
+        );
+
+        // If admin just connected Cloud Sync and already chose a local photo, push it to cloud immediately
+        if (isManualConnect && profileImg && profileImg.src && profileImg.src.startsWith("data:image")) {
+          try {
+            await setDoc(profileDocRef, {
+              photoUrl: profileImg.src,
+              updatedAt: Date.now()
+            }, { merge: true });
+          } catch (syncErr) {}
+        }
+
+        return true;
+      } catch (err) {
+        console.error("Firebase connection failed:", err);
+        useFirestore = false;
+        updateCloudSyncBadge(false, "Connection Error • Check Rules/Config");
+        return false;
+      }
+    }
+
+    async function initStorage() {
+      allWishes = loadLocalWishes();
+      renderAdminWishes();
+
+      const activeConfig = getActiveFirebaseConfig();
+      if (activeConfig) {
+        await connectToFirestore(activeConfig, false);
+      } else {
+        updateCloudSyncBadge(false);
+      }
+    }
+
+    // ==========================================
+    // 2. PROFILE PHOTO CUSTOMIZATION (ADMIN ONLY -> PUBLIC LIVE SYNC)
+    // ==========================================
+    const profileImg = document.getElementById("uzma-profile-img");
+    const profileInput = document.getElementById("profile-upload-input");
+
+    try {
+      const savedPhoto = localStorage.getItem(LOCAL_PHOTO_KEY);
+      if (savedPhoto && savedPhoto.startsWith("data:image")) {
+        profileImg.src = savedPhoto;
+      }
+    } catch (e) {}
+
+    function compressImageToDataUrl(file, maxDim = 460, quality = 0.82) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error("File read error"));
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onerror = () => resolve(ev.target.result);
+          img.onload = () => {
+            let w = img.width;
+            let h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w > h) {
+                h = Math.round((h * maxDim) / w);
+                w = maxDim;
+              } else {
+                w = Math.round((w * maxDim) / h);
+                h = maxDim;
+              }
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    if (profileInput) {
+      profileInput.addEventListener("change", async (e) => {
+        if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+          e.target.value = "";
+          showToast("Unlock the Admin Vault first to change the profile photo.", "🔒");
+          requireAdminAccess(() => {
+            profileInput.click();
+          });
+          return;
+        }
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        try {
+          const compressedDataUrl = await compressImageToDataUrl(file, 460, 0.82);
+          profileImg.src = compressedDataUrl;
+          profileImg.setAttribute("src", compressedDataUrl);
+          try {
+            localStorage.setItem(LOCAL_PHOTO_KEY, compressedDataUrl);
+          } catch (err) {}
+
+          if (useFirestore && db) {
+            try {
+              const profileDocRef = doc(db, "artifacts", appId, "public", "data", "site_settings", "profile");
+              await setDoc(profileDocRef, {
+                photoUrl: compressedDataUrl,
+                updatedAt: Date.now()
+              }, { merge: true });
+              showToast("Profile photo saved to Cloud for all visitors!", "☁️");
+            } catch (cloudErr) {
+              console.error("Failed to save profile photo to cloud:", cloudErr);
+              showToast("Saved locally! Check Firestore rules to sync publicly.", "⚠️");
+            }
+          } else {
+            showToast("Photo updated! Connect Cloud Sync or Export HTML for GitHub.", "📸");
+          }
+        } catch (err) {
+          showToast("Could not load photo. Please try another image.", "⚠️");
+        }
+      });
+    }
+
+    // Cloud Sync Save & Disconnect Buttons inside Admin Vault
+    const saveFbConfigBtn = document.getElementById("save-firebase-config-btn");
+    const clearFbConfigBtn = document.getElementById("clear-firebase-config-btn");
+    const fbConfigInput = document.getElementById("firebase-config-input");
+
+    if (saveFbConfigBtn && fbConfigInput) {
+      saveFbConfigBtn.addEventListener("click", async () => {
+        if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+          showToast("Admin Vault access required", "🔒");
+          return;
+        }
+        const parsed = parseFirebaseConfigInput(fbConfigInput.value);
+        if (!parsed) {
+          showToast("Invalid Firebase config. Paste valid JSON with apiKey & projectId.", "⚠️");
+          return;
+        }
+        saveFbConfigBtn.disabled = true;
+        saveFbConfigBtn.textContent = "Connecting...";
+        try {
+          localStorage.setItem(LOCAL_FB_CONFIG_KEY, JSON.stringify(parsed));
+          const embeddedEl = document.getElementById("embedded-firebase-config");
+          if (embeddedEl) {
+            embeddedEl.textContent = JSON.stringify(parsed);
+          }
+          const ok = await connectToFirestore(parsed, true);
+          if (ok) {
+            showToast("Cloud Sync connected! Photo & wishes now sync publicly.", "☁️");
+          } else {
+            showToast("Could not connect. Verify Firestore is in Test Mode.", "⚠️");
+          }
+        } finally {
+          saveFbConfigBtn.disabled = false;
+          saveFbConfigBtn.innerHTML = "<span>☁️</span><span>Save &amp; Connect Cloud Sync</span>";
+        }
+      });
+    }
+
+    if (clearFbConfigBtn) {
+      clearFbConfigBtn.addEventListener("click", () => {
+        if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+          showToast("Admin Vault access required", "🔒");
+          return;
+        }
+        if (typeof unsubscribeWishes === "function") unsubscribeWishes();
+        if (typeof unsubscribeProfile === "function") unsubscribeProfile();
+        useFirestore = false;
+        db = null;
+        try {
+          localStorage.removeItem(LOCAL_FB_CONFIG_KEY);
+        } catch (e) {}
+        const embeddedEl = document.getElementById("embedded-firebase-config");
+        if (embeddedEl) embeddedEl.textContent = "null";
+        if (fbConfigInput) fbConfigInput.value = "";
+        updateCloudSyncBadge(false);
+        showToast("Cloud Sync disconnected (Local Mode active)", "🔌");
+      });
+    }
+
+    // ==========================================
+    // 3. LIVE COUNTDOWN TIMER TO 10 JANUARY 2027
+    // ==========================================
+    const targetDate = new Date("2027-01-10T00:00:00").getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = targetDate - now;
+
+      if (diff <= 0) {
+        document.getElementById("countdown-label").textContent = "🎉 Happy Birthday Uzma Khan! 🎉";
+        document.getElementById("cd-days").textContent = "00";
+        document.getElementById("cd-hours").textContent = "00";
+        document.getElementById("cd-mins").textContent = "00";
+        document.getElementById("cd-secs").textContent = "00";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ==========================================
+    // 4. INTERACTIVE BALLOONS & FLOATING HEARTS
+    // ==========================================
+    const floatingStage = document.getElementById("floating-stage");
+    const balloonColors = ["#e87996", "#f2a4b6", "#efd3a8", "#d45477", "#f472b6", "#fb7185"];
+
+    function createFloatingElement() {
+      const isHeart = Math.random() > 0.45;
+      const item = document.createElement("div");
+      item.className = "floating-item";
+
+      const leftPos = Math.random() * 90 + 3;
+      const duration = Math.random() * 6 + 9;
+      const size = Math.random() * 16 + 38;
+      const color = balloonColors[Math.floor(Math.random() * balloonColors.length)];
+
+      item.style.left = `${leftPos}%`;
+      item.style.animationDuration = `${duration}s`;
+      item.style.width = `${size}px`;
+
+      if (isHeart) {
+        item.innerHTML = `
+          <svg viewBox="0 0 64 64" width="${size}" height="${size}" style="filter: drop-shadow(0 6px 12px rgba(232,121,150,0.45));">
+            <path d="M32 56 C32 56 8 40 8 22 C8 13 15 7 23 7 C27.5 7 31 9.5 32 13 C33 9.5 36.5 7 41 7 C49 7 56 13 56 22 C56 40 32 56 32 56 Z" fill="${color}" stroke="#fff5f7" stroke-width="1.5"/>
+          </svg>
+        `;
+      } else {
+        item.innerHTML = `
+          <svg viewBox="0 0 64 84" width="${size}" height="${size * 1.3}" style="filter: drop-shadow(0 8px 14px rgba(0,0,0,0.35));">
+            <ellipse cx="32" cy="28" rx="22" ry="26" fill="${color}" stroke="#fff5f7" stroke-width="1.4"/>
+            <ellipse cx="24" cy="19" rx="5" ry="9" fill="rgba(255,255,255,0.35)" transform="rotate(-20 24 19)"/>
+            <polygon points="32,54 28,60 36,60" fill="${color}"/>
+            <path d="M32 60 Q28 70 34 82" stroke="#efd3a8" stroke-width="1.5" fill="none"/>
+          </svg>
+        `;
+      }
+
+      item.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const rect = item.getBoundingClientRect();
+        const normX = (rect.left + rect.width / 2) / window.innerWidth;
+        const normY = (rect.top + rect.height / 2) / window.innerHeight;
+
+        if (typeof confetti === "function") {
+          confetti({
+            particleCount: 28,
+            spread: 60,
+            startVelocity: 22,
+            origin: { x: normX, y: normY },
+            colors: ["#f2a4b6", "#efd3a8", "#e87996", "#ffffff"]
+          });
+        }
+        item.remove();
+      });
+
+      floatingStage.appendChild(item);
+
+      setTimeout(() => {
+        if (item.parentNode) item.remove();
+      }, duration * 1000);
+    }
+
+    function burstBalloonsAndHearts(count = 14) {
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => createFloatingElement(), i * 180);
+      }
+    }
+
+    burstBalloonsAndHearts(8);
+    setInterval(() => {
+      if (document.visibilityState === "visible") {
+        createFloatingElement();
+      }
+    }, 2400);
+
+    document.getElementById("release-balloons-btn").addEventListener("click", () => {
+      burstBalloonsAndHearts(16);
+      showToast("Balloons & hearts released for Uzma!", "🎈");
+    });
+
+    // ==========================================
+    // 5. INTERACTIVE BIRTHDAY CAKE CANDLES
+    // ==========================================
+    const cakeBtn = document.getElementById("birthday-cake-btn");
+    const cakeInstruction = document.getElementById("cake-instruction");
+    const cakeBanner = document.getElementById("cake-celebration-banner");
+    let candlesLit = true;
+
+    cakeBtn.addEventListener("click", () => {
+      const flames = document.querySelectorAll(".candle-flame");
+      if (candlesLit) {
+        flames.forEach((f) => f.classList.add("blown-out"));
+        candlesLit = false;
+        cakeInstruction.textContent = "Candles blown out! Tap the cake again anytime to relight them ✨";
+        cakeBanner.classList.remove("hidden");
+
+        if (typeof confetti === "function") {
+          confetti({
+            particleCount: 110,
+            spread: 85,
+            origin: { y: 0.6 },
+            colors: ["#f2a4b6", "#efd3a8", "#e87996", "#ffffff", "#d45477"]
+          });
+        }
+        burstBalloonsAndHearts(10);
+      } else {
+        flames.forEach((f) => f.classList.remove("blown-out"));
+        candlesLit = true;
+        cakeInstruction.textContent = "Tap the luxury birthday cake below to blow out the glowing candles and make a birthday wish! 🎉";
+        cakeBanner.classList.add("hidden");
+      }
+    });
+
+    // ==========================================
+    // 6. PRIVATE BIRTHDAY WISHES SUBMISSION
+    // ==========================================
+    const wishForm = document.getElementById("wish-form");
+    const wishSentBox = document.getElementById("wish-sent-confirmation");
+    const submitWishBtn = document.getElementById("submit-wish-btn");
+
+    function showWishSentConfirmation() {
+      wishForm.reset();
+      wishForm.classList.add("hidden");
+      wishSentBox.classList.remove("hidden");
+      if (typeof confetti === "function") {
+        confetti({ particleCount: 70, spread: 70, origin: { y: 0.7 } });
+      }
+    }
+
+    wishForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const nameInput = document.getElementById("sender-name");
+      const msgInput = document.getElementById("wish-message");
+      const themeInput = document.querySelector('input[name="wish-theme"]:checked');
+
+      const senderName = nameInput.value.trim();
+      const message = msgInput.value.trim();
+      const theme = themeInput ? themeInput.value : "balloon";
+
+      if (!senderName || !message) {
+        showToast("Please enter both your name and birthday wish.", "⚠️");
+        return;
+      }
+
+      submitWishBtn.disabled = true;
+      submitWishBtn.textContent = "Sending Privately...";
+
+      const newWish = {
+        senderName,
+        message,
+        theme,
+        favorite: false,
+        createdAt: Date.now()
+      };
+
+      try {
+        if (useFirestore && db && currentUser) {
+          const wishesCol = collection(db, "artifacts", appId, "public", "data", "birthday_wishes");
+          await addDoc(wishesCol, newWish);
+        } else {
+          allWishes.unshift({ id: "local_" + Date.now(), ...newWish });
+          saveLocalWishes();
+          renderAdminWishes();
+        }
+        showWishSentConfirmation();
+      } catch (err) {
+        console.error("Failed to save wish:", err);
+        allWishes.unshift({ id: "local_" + Date.now(), ...newWish });
+        saveLocalWishes();
+        renderAdminWishes();
+        showWishSentConfirmation();
+      } finally {
+        submitWishBtn.disabled = false;
+        submitWishBtn.innerHTML = "<span>✨</span><span>Send Private Birthday Wish</span>";
+      }
+    });
+
+    document.getElementById("send-another-wish-btn").addEventListener("click", () => {
+      wishSentBox.classList.add("hidden");
+      wishForm.classList.remove("hidden");
+    });
+
+    // ==========================================
+    // 7. ADMIN-ONLY WISHES VAULT (PASSWORD: uzmarazaq)
+    // ==========================================
+    const adminModal = document.getElementById("admin-login-modal");
+    const adminDashboard = document.getElementById("admin-dashboard");
+    const adminPinForm = document.getElementById("admin-pin-form");
+    const adminPinInput = document.getElementById("admin-pin-input");
+    const adminPinError = document.getElementById("admin-pin-error");
+    const wishesListEl = document.getElementById("admin-wishes-list");
+    const wishCountBadge = document.getElementById("wish-count-badge");
+    const adminLogoutBtn = document.getElementById("admin-logout-btn");
+    let isAdminAuthenticated = false;
+    let pendingAdminAction = null;
+
+    function requireAdminAccess(actionFn) {
+      if (isAdminAuthenticated && !adminDashboard.classList.contains("hidden")) {
+        actionFn();
+        return;
+      }
+      pendingAdminAction = actionFn;
+      adminPinInput.value = "";
+      adminPinError.classList.add("hidden");
+      adminModal.classList.remove("hidden");
+      adminModal.classList.add("flex");
+      setTimeout(() => adminPinInput.focus(), 100);
+    }
+
+    document.getElementById("open-admin-modal-btn").addEventListener("click", () => {
+      pendingAdminAction = null;
+      adminPinInput.value = "";
+      adminPinError.classList.add("hidden");
+      adminModal.classList.remove("hidden");
+      adminModal.classList.add("flex");
+      setTimeout(() => adminPinInput.focus(), 100);
+    });
+
+    document.getElementById("close-admin-modal-btn").addEventListener("click", () => {
+      pendingAdminAction = null;
+      adminModal.classList.add("hidden");
+      adminModal.classList.remove("flex");
+    });
+
+    adminPinForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (adminPinInput.value.trim() === ADMIN_PIN) {
+        isAdminAuthenticated = true;
+        adminModal.classList.add("hidden");
+        adminModal.classList.remove("flex");
+        adminDashboard.classList.remove("hidden");
+        renderAdminWishes();
+        const callback = pendingAdminAction;
+        pendingAdminAction = null;
+        if (typeof callback === "function") {
+          callback();
+        } else {
+          adminDashboard.scrollIntoView({ behavior: "smooth" });
+          showToast("Admin Vault unlocked!", "🔓");
+        }
+      } else {
+        adminPinError.classList.remove("hidden");
+      }
+    });
+
+    if (adminLogoutBtn) {
+      adminLogoutBtn.addEventListener("click", () => {
+        isAdminAuthenticated = false;
+        pendingAdminAction = null;
+        adminDashboard.classList.add("hidden");
+        shareHelperModal.classList.add("hidden");
+        shareHelperModal.classList.remove("flex");
+        showToast("Admin Vault locked", "🔒");
+      });
+    }
+
+    // Filter Buttons
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          b.classList.remove("bg-[#8B264B]", "text-white");
+          b.classList.add("bg-white", "text-[#1E1B2E]", "border", "border-[#D49A2A]/40");
+        });
+        btn.classList.remove("bg-white", "text-[#1E1B2E]", "border", "border-[#D49A2A]/40");
+        btn.classList.add("bg-[#8B264B]", "text-white");
+        activeFilter = btn.dataset.filter;
+        renderAdminWishes();
+      });
+    });
+
+    function getThemeBadge(theme) {
+      if (theme === "heart") return { icon: "💖", label: "Heart Wish" };
+      if (theme === "cake") return { icon: "🎂", label: "Cake Wish" };
+      return { icon: "🎈", label: "Balloon Wish" };
+    }
+
+    function renderAdminWishes() {
+      if (wishCountBadge) {
+        wishCountBadge.textContent = `${allWishes.length} ${allWishes.length === 1 ? "Wish" : "Wishes"}`;
+      }
+
+      const filtered = allWishes.filter((w) => {
+        if (activeFilter === "all") return true;
+        if (activeFilter === "favorite") return Boolean(w.favorite);
+        return w.theme === activeFilter;
+      });
+
+      if (filtered.length === 0) {
+        wishesListEl.innerHTML = `
+          <div class="text-center py-8 px-4 rounded-2xl bg-white border border-[#D49A2A]/40 text-[#4A4458] text-xs sm:text-sm font-semibold">
+            No private wishes found in this category yet. Share the website so friends can send wishes!
+          </div>
+        `;
+        return;
+      }
+
+      wishesListEl.innerHTML = "";
+      filtered.forEach((wish) => {
+        const badge = getThemeBadge(wish.theme);
+        const dateStr = wish.createdAt
+          ? new Date(wish.createdAt).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })
+          : "Just now";
+
+        const card = document.createElement("div");
+        card.className = "p-4 rounded-2xl bg-white border border-[#D49A2A]/50 shadow-sm flex flex-col gap-2";
+
+        const headerRow = document.createElement("div");
+        headerRow.className = "flex items-center justify-between gap-2";
+
+        const senderInfo = document.createElement("div");
+        senderInfo.className = "flex items-center gap-2.5";
+        senderInfo.innerHTML = `
+          <span class="text-2xl">${badge.icon}</span>
+          <div>
+            <div class="font-bold text-sm text-[#1E1B2E]">${escapeHtml(wish.senderName)}</div>
+            <div class="text-[11px] text-[#8B264B] font-bold">${badge.label} &bull; ${dateStr}</div>
+          </div>
+        `;
+
+        const actions = document.createElement("div");
+        actions.className = "flex items-center gap-1.5";
+
+        const favBtn = document.createElement("button");
+        favBtn.type = "button";
+        favBtn.title = "Favorite Wish";
+        favBtn.className = `px-2.5 py-1 rounded-lg text-xs font-bold transition cursor-pointer ${
+          wish.favorite ? "bg-[#D49A2A] text-[#1E1B2E]" : "bg-[#FAF7F2] text-[#1E1B2E] border border-[#D49A2A]/40 hover:bg-[#f0e9dd]"
+        }`;
+        favBtn.textContent = wish.favorite ? "⭐ Saved" : "☆ Favorite";
+        favBtn.addEventListener("click", () => toggleFavoriteWish(wish));
+
+        const delBtn = document.createElement("button");
+        delBtn.type = "button";
+        delBtn.title = "Delete Wish";
+        delBtn.className = "px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs font-bold transition cursor-pointer";
+        delBtn.textContent = "Delete";
+        delBtn.addEventListener("click", () => removeWish(wish));
+
+        actions.appendChild(favBtn);
+        actions.appendChild(delBtn);
+        headerRow.appendChild(senderInfo);
+        headerRow.appendChild(actions);
+
+        const bodyText = document.createElement("p");
+        bodyText.className = "text-xs sm:text-sm text-[#1E1B2E] leading-relaxed whitespace-pre-wrap pt-2 border-t border-[#D49A2A]/25";
+        bodyText.textContent = wish.message;
+
+        card.appendChild(headerRow);
+        card.appendChild(bodyText);
+        wishesListEl.appendChild(card);
+      });
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement("div");
+      div.textContent = str || "";
+      return div.innerHTML;
+    }
+
+    async function toggleFavoriteWish(wish) {
+      const nextFav = !wish.favorite;
+      if (useFirestore && db && !String(wish.id).startsWith("local_")) {
+        try {
+          const ref = doc(db, "artifacts", appId, "public", "data", "birthday_wishes", wish.id);
+          await updateDoc(ref, { favorite: nextFav });
+          return;
+        } catch (e) {}
+      }
+      wish.favorite = nextFav;
+      saveLocalWishes();
+      renderAdminWishes();
+    }
+
+    async function removeWish(wish) {
+      if (useFirestore && db && !String(wish.id).startsWith("local_")) {
+        try {
+          const ref = doc(db, "artifacts", appId, "public", "data", "birthday_wishes", wish.id);
+          await deleteDoc(ref);
+          showToast("Wish removed", "🗑️");
+          return;
+        } catch (e) {}
+      }
+      allWishes = allWishes.filter((w) => w.id !== wish.id);
+      saveLocalWishes();
+      renderAdminWishes();
+      showToast("Wish removed", "🗑️");
+    }
+
+    // ==========================================
+    // 8. ADMIN-ONLY DOWNLOAD, COPY CODE & WHATSAPP SHARE
+    // ==========================================
+    const shareHelperModal = document.getElementById("share-helper-modal");
+    const exportedHtmlBox = document.getElementById("exported-html-box");
+
+    async function copyTextSafe(text) {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (e) {}
+      try {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(textarea);
+        return ok;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function buildStandaloneHtml() {
+      const clonedDoc = document.documentElement.cloneNode(true);
+      const clonedImg = clonedDoc.querySelector("#uzma-profile-img");
+      if (clonedImg && profileImg.src) {
+        clonedImg.setAttribute("src", profileImg.src);
+      }
+
+      // Embed active Firebase config cleanly so exported GitHub file has live Cloud Sync out-of-the-box
+      const activeConfig = getActiveFirebaseConfig();
+      const clonedEmbeddedCfg = clonedDoc.querySelector("#embedded-firebase-config");
+      if (clonedEmbeddedCfg) {
+        clonedEmbeddedCfg.textContent = activeConfig ? JSON.stringify(activeConfig) : "null";
+      }
+
+      // Clear any raw textarea value inside cloned admin panel
+      const clonedCfgTextarea = clonedDoc.querySelector("#firebase-config-input");
+      if (clonedCfgTextarea) {
+        clonedCfgTextarea.textContent = "";
+      }
+
+      // Keep Admin Vault locked in exported file for public visitors
+      const clonedAdmin = clonedDoc.querySelector("#admin-dashboard");
+      if (clonedAdmin) {
+        clonedAdmin.classList.add("hidden");
+      }
+      const clonedToast = clonedDoc.querySelector("#toast-banner");
+      if (clonedToast) {
+        clonedToast.classList.add("hidden");
+        clonedToast.classList.remove("flex");
+      }
+      const clonedShareModal = clonedDoc.querySelector("#share-helper-modal");
+      if (clonedShareModal) {
+        clonedShareModal.classList.add("hidden");
+        clonedShareModal.classList.remove("flex");
+      }
+      const clonedExportBox = clonedDoc.querySelector("#exported-html-box");
+      if (clonedExportBox) {
+        clonedExportBox.textContent = "";
+      }
+      return "<!DOCTYPE html>\n" + clonedDoc.outerHTML;
+    }
+
+    async function triggerMultiLayerDownload() {
+      if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+        showToast("Admin password required to download HTML file", "🔒");
+        requireAdminAccess(() => triggerMultiLayerDownload());
+        return;
+      }
+      const fullHtml = buildStandaloneHtml();
+      const fileName = "index.html";
+
+      if (exportedHtmlBox) {
+        exportedHtmlBox.value = fullHtml;
+      }
+
+      try {
+        const blob = new Blob([fullHtml], { type: "application/octet-stream" });
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = blobUrl;
+        a.download = fileName;
+        a.rel = "noopener";
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 3000);
+      } catch (e) {}
+
+      try {
+        const base64Html = btoa(unescape(encodeURIComponent(fullHtml)));
+        const dataUrl = "data:application/octet-stream;base64," + base64Html;
+        const a2 = document.createElement("a");
+        a2.href = dataUrl;
+        a2.download = fileName;
+        a2.style.display = "none";
+        document.body.appendChild(a2);
+        a2.click();
+        document.body.removeChild(a2);
+      } catch (e) {}
+
+      try {
+        const fileObj = new File([fullHtml], fileName, { type: "text/html" });
+        if (navigator.canShare && navigator.canShare({ files: [fileObj] })) {
+          await navigator.share({
+            files: [fileObj],
+            title: "Uzma Khan Birthday Website"
+          });
+        }
+      } catch (e) {}
+
+      shareHelperModal.classList.remove("hidden");
+      shareHelperModal.classList.add("flex");
+      showToast("Export ready! Save as index.html for GitHub.", "⬇️");
+    }
+
+    document.getElementById("whatsapp-share-btn").addEventListener("click", () => {
+      if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+        showToast("Admin Vault access required", "🔒");
+        return;
+      }
+      const currentUrl = window.location.href;
+      const message = `🎂✨ Join me in celebrating *Uzma Khan — Special Birthday Celebration* on *10 January 2027*! Send your private birthday wishes here:\n${currentUrl}`;
+      window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("copy-link-btn").addEventListener("click", async () => {
+      if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+        showToast("Admin Vault access required", "🔒");
+        return;
+      }
+      const currentUrl = window.location.href;
+      await copyTextSafe(currentUrl);
+      showToast("Website link copied!", "🔗");
+    });
+
+    const adminDownloadBtn = document.getElementById("admin-download-html-btn");
+    if (adminDownloadBtn) {
+      adminDownloadBtn.addEventListener("click", () => requireAdminAccess(triggerMultiLayerDownload));
+    }
+    document.getElementById("modal-download-html-btn").addEventListener("click", () => requireAdminAccess(triggerMultiLayerDownload));
+
+    document.getElementById("modal-copy-html-btn").addEventListener("click", async () => {
+      if (!isAdminAuthenticated || adminDashboard.classList.contains("hidden")) {
+        showToast("Admin password required to copy website HTML code", "🔒");
+        requireAdminAccess(() => {});
+        return;
+      }
+      const fullHtml = buildStandaloneHtml();
+      const copied = await copyTextSafe(fullHtml);
+      if (copied) {
+        showToast("Full Website HTML Code copied to clipboard!", "📋");
+      } else if (exportedHtmlBox) {
+        exportedHtmlBox.focus();
+        exportedHtmlBox.select();
+        showToast("Code selected! Tap Copy on your device.", "📋");
+      }
+    });
+
+    document.getElementById("close-share-modal-btn").addEventListener("click", () => {
+      shareHelperModal.classList.add("hidden");
+      shareHelperModal.classList.remove("flex");
+    });
+
+    // Boot Storage & Cloud Sync
+    initStorage();
+  </script>
+</body>
+</html>
